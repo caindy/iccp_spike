@@ -1,0 +1,3 @@
+[submodule "FreeTase2"]
+	path = FreeTase2
+	url = https://github.com/caindy/FreeTase2.git

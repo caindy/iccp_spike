@@ -1,0 +1,41 @@
+iso_parameters:
+  local_ae_qual: 1
+  local_ap_title: 1.2.32.2
+  local_pselector:
+  - 0
+  - 0
+  - 0
+  - 1
+  local_sselector:
+  - 0
+  - 1
+  local_tselector:
+  - 0
+  - 1
+  remote_ae_qual: 21
+  remote_ap_title: 1.2.3
+  remote_pselector:
+  - 0
+  - 0
+  - 0
+  - 1
+  remote_sselector:
+  - 0
+  - 1
+  remote_tselector:
+  - 0
+  - 1
+  use_defaults: true
+tase2_parameters:
+  ae_title: 1.2.32.2-1
+  assoc_id: TestAssoc
+  blt_id: TestBilTab
+  blt_version: '1'
+  domain: TestDomain
+  supported_features: '1.2'
+  tase2_version: 2000-8
+transport_parameters:
+  keepalive: 5
+  remote_port: 102
+  remote_server: 127.0.0.1
+  tls: false

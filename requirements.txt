@@ -1,0 +1,3 @@
+nicegui
+pyiec61850-ng
+PyYAML
